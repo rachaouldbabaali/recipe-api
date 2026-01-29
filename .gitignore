@@ -1,0 +1,4 @@
+node_modules
+.env
+seedRecipes23.js
+seedHalalRecipes.js
